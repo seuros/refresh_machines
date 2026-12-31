@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.5](https://github.com/seuros/refresh_machines/compare/refresh_machines/v0.7.4...refresh_machines/v0.7.5) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** raise the coalesce-machines floor to 0.8.2 ([02cf497](https://github.com/seuros/refresh_machines/commit/02cf497ff9d73047445198f207811963b3bf383e))
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([44cc2d3](https://github.com/seuros/refresh_machines/commit/44cc2d38aa9b1437ac952e1df3ff6b8dcf30c8b6))
+
 ## [0.7.4](https://github.com/seuros/refresh_machines/compare/refresh_machines/v0.7.3...refresh_machines/v0.7.4) (2026-11-16)
 
 

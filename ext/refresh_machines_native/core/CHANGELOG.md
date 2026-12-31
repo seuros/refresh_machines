@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.2](https://github.com/seuros/refresh_machines/compare/refresh-machines-v0.8.1...refresh-machines-v0.8.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([44cc2d3](https://github.com/seuros/refresh_machines/commit/44cc2d38aa9b1437ac952e1df3ff6b8dcf30c8b6))
+
 ## [0.8.1](https://github.com/seuros/refresh_machines/compare/refresh-machines-v0.8.0...refresh-machines-v0.8.1) (2026-11-16)
 
 
